@@ -1,0 +1,7 @@
+In order to run PowerShell scripts you need the usual steps (I thought step two below was optional, but it seems to be required for the scripts to run at all):
+
+1: Modify the execution policy for PowerShell scripts. Group policy could override local settings and make it impossible to run PowerShell scripts without administrator approval. I use "RemoteSigned" as policy. Open PowerShell with admin rights and run this command: Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+
+2: Unblock the downloaded script file by running this command in PowerShell: Unblock-File -Path "C:\Path\To\YourScript.ps1". This removes the "downloaded flag" from the file (the actual term is MoTW). I am not sure if you need to launch PowerShell as administrator to do this. You can also do this by right clicking the file => "Properties" and then check "Remove blocking" (or equivalent) in the "General" tab and finally click OK. 
+
+Then I personally just right-click a script and select "Run with PowerShell".
