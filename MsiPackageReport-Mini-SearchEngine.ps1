@@ -15,8 +15,8 @@
 # %TMP% folder (only if MSI logging policy is enabled) will pile up since they
 # are generated per MSI package every time the script is run.
 #
-# If you have automatic MSI logging enabled, you will also see one log file
-# created per MSI package in the system's %TEMP% folder (per run). This 
+# To be specific: if you have automatic MSI logging enabled, you will see one
+# log file created per MSI package in the system's %TEMP% folder (per run). This 
 # happens only if the custom MSI logging policy is enabled.
 #
 # Check this SO answer for details on MSI auto logging (scroll down a bit):
