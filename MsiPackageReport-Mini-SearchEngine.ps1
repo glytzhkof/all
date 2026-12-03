@@ -11,8 +11,9 @@
 #
 # This script will generate some entries in the system's event log ("Program").
 # These entries are harmless, but may constitute some "noise" for system 
-# administrators - especially since they are generated every time the script
-# is run.
+# administrators. The event log entries and potential automatic log files in the 
+# %TMP% folder (only if MSI logging policy is enabled) will pile up since they
+# are generated per MSI package every time the script is run.
 #
 # If you have automatic MSI logging enabled, you will also see one log file
 # created per MSI package in the system's %TEMP% folder (per run). This 
